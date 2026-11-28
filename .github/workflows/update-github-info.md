@@ -17,6 +17,7 @@ network:
   allowed:
     - github.com
     - github.blog
+    - awesome-copilot.github.com
 engine:
   id: copilot
   copilot-sdk: true
@@ -30,6 +31,10 @@ Use these sources:
 - `notes/mona-notes.md`
 - GitHub Blog: https://github.blog/latest/
 - GitHub Changelog: https://github.blog/changelog/
+- Awesome Copilot workflows: https://awesome-copilot.github.com/workflows/
+
+Fetch https://awesome-copilot.github.com/workflows/ with web-fetch and use it as
+an additional source for workflow ideas.
 
 Read external public guidance with web-fetch. Read repository guidance or reference
 files with GitHub repository API tools instead of terminal, CLI, or sandboxed
